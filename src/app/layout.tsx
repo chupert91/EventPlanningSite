@@ -7,8 +7,8 @@ import { Providers } from './providers'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'HVAC Takeoff Pro - Automated HVAC Equipment Counting',
-  description: 'B2B SaaS for accelerated HVAC takeoff through automated part counts',
+  title: 'Elegant Events - Professional Event Planning',
+  description: 'Transform your vision into unforgettable moments',
 }
 
 export default function RootLayout({
